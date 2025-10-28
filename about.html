@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha5122SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Tesla</title>
+    <Style>
+        *{
+            margin: 0px;
+            padding: 0px;
+           
+            box-sizing: border-box;
+        }
+        .fluid-layout{
+ max-width: 1200px;
+        width: 90%;
+        margin: 0 auto;
+        padding: 0 2rem;
+        }
+      header{
+        /* padding: 0 2rem; */
+        /* width: ; */
+       
+        display: flex;
+        height: 70px; 
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+        /* background-color: #242730; */
+      }   
+      .logo{
+        /* margin-left: 50px; */
+      } 
+      .icons{
+        display: flex;
+        gap: .5rem;
+      }
+       
+      .nav ul{
+        list-style: none;
+        display: flex;
+        align-items: center;
+      }
+      
+      .nav ul li a{
+        text-decoration: none;
+        color: black;
+        align-items: center;
+        text-align: center;
+        /* margin-left: 20px; */
+        padding: 10px;
+        font-size: medium;
+        font-weight: bold;
+      }
+      .nav ul li .dropdown{
+        display: none;
+        position: absolute;
+        width: 100%;
+        height: 0px;
+        left: 0;
+        top: 50px;
+        
+      }
+              .descover{
+          display: flex;
+          justify-content: space-evenly;
+          margin-top: 30px;
+          margin-bottom: 30px;
+          font-weight: bold;
+          list-style: none;
+        }
+        .descover h6{
+          font-size: larger;
+          margin-left: 20px;
+        }
+        .descover li{
+            margin-bottom: 7px;
+        }
+        .descover h6 li a{
+            text-decoration: none;
+            color: black;
+            font-size: medium;
+            font-weight: 100;
+        }
+     
+      .nav ul li:hover .dropdown{
+        display: flex;
+        z-index: 3;
+        transform:translateY(0px);
+        transition: 2s ease-in-out;
+        background-color: white;
+        margin-top: 10px;
+        width:100%;
+         height: 450px;
+         box-shadow: 0px 60px  50px rgba(0, 0, 0, 0.345);
+
+      }
+      .nav ul li:hover  .shop{
+        display: flex;
+        z-index: 3;
+        background-color: white;
+        margin-top: 10px;
+        width:100%;
+         height: 300px;
+         box-shadow: 0px 60px  50px rgba(0, 0, 0, 0.345);
+
+      }
+        .nav ul li:hover  .Energy{
+        display: flex;
+        z-index: 3;
+        background-color: white;
+        margin-top: 10px;
+        width:100%;
+        height: 400px;
+         box-shadow: 0px 60px  50px rgba(0, 0, 0, 0.345);
+
+      }
+      .cars{
+        display: flex;
+        flex: 3;
+        flex-wrap: wrap;
+        text-align: center;
+      }
+      
+      img{
+        width: 200px;
+        height: 100px;
+      }
+      .car1{        
+        display: inline-block;
+        width: 300px;
+      }
+      .car1 h4{
+        font-size: 20px;
+        text-align: center;
+        margin-bottom: 10px;
+      }
+      .car a{
+        text-align: center;
+        font-size: small;
+        padding-bottom: 20px;
+      }
+      .Object{
+        display: flex;
+        flex: 1;
+        width: 20%;
+        padding: 20px;
+        flex-wrap: wrap;       
+          /* gap: 10px;       */
+          /* padding: 0px; */
+      }
+      .Object ul{
+        list-style: none;
+        display: block;
+      }
+      .Object ul li{
+      justify-content: left;
+      padding: 8px;
+      border-left: 1px solid black;
+      }
+      
+
+        button:hover{
+            background-color: rgba(115, 112, 112, 0.715);
+            color: black;
+        }
+        /* addittion css */
+        
+         .tesla{
+          display: block;
+           height: 500px;
+           margin-bottom: 20px;
+           border: 2px slod black;
+           background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Meet-Model-3-Desktop.jpg);
+           background-size: cover;
+           background-position: center;
+           position: relative;
+            text-align: center;
+        padding-top: 80px;
+        /* margin-bottom: 1000px; */
+        color: white;
+        }
+        .tesla h2{
+        font-size: 80px;
+        text-align: center;
+     }
+     .tesla p{
+        font-size: 20px;
+        text-decoration: underline;
+     }
+     button{
+        padding: 12px 80px;
+        margin-left: 10px;
+        border-radius: 5px;
+        border: none;
+        margin-top: 20px;
+        height: 45px;
+
+     }
+     .btn-color{
+        background-color: #3e6ae1;
+        color: white;
+     }
+         .content{
+            background-color: rgba(0, 0, 0, 0.491);
+            display:block;
+            width: 500px;
+            height: 200px;
+            position: absolute;
+            top: 20%;
+            left: 30%;
+            z-index: 1;
+          justify-content: center;
+          align-items: center;
+            text-align: center;
+            color:white;
+            border-radius: 10px;
+        }
+        .content h1{
+            padding: 30px;
+
+        }
+        .content button{
+            margin-top: 20px;
+            font-size: 15px;
+            font-weight: bolder;
+            padding: 14px;
+            border-radius: 10px;
+        }
+         .body{
+            display: flex;
+            width: 90%;
+            height: 250px;
+            border-radius: 10px;
+            margin: 0 auto;
+            justify-content: space-around;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .container1{
+            display: flex;
+            flex: 1;
+            width: 40%;
+            height: 100%;
+            font-size: larger;
+            /* text-align: center;
+            justify-content: center; */
+            background-color:#f4f4f4;
+            border-radius: 10px;
+            position: relative;
+        }
+        .container1 .img1{
+            position: absolute;
+            background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Grid-Current-Offers.jpg);
+            background-position: center;
+            background-size: cover;
+            width: 150px;
+            height:100% ;
+            right: 0;
+            top: 0;
+        }
+
+        .container2{
+            display: flex;
+            flex: 1;
+            width: 40%;
+            height: 100%;
+            background-color:#f4f4f4;
+            border-radius: 10px;
+            position: relative;
+        }
+            .container2 .img2{
+            display: flex;
+            flex: 3;
+            position: absolute;
+            background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/ASM-2025-Homepage-Grid-US.jpg);
+            background-position: center;
+            background-size: cover;
+            width: 150px;
+            height: 100%;
+            right: 0;
+            top: 0;
+        }
+        .currentoffers{
+            width: 350px;
+            margin-left: 50px;
+            align-content: center;
+        }
+        .currentoffers h1{
+            margin-bottom: 10px;
+        }
+        .currentoffers p{
+            margin-bottom: 5px;
+        }
+        .currentoffers button{
+            padding: 10px;
+            width: 200px;
+            border: none;
+            border-radius: 5px;
+            background-color: white;
+        }
+        .modelbox{
+          display: flex;
+          flex-wrap: wrap;
+          gap: 10px;
+        }
+       
+        .models{
+            width: 800px;
+            height: 500px;
+            background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-Y-Standard-Desktop.jpg);
+            background-size: cover;
+           background-position: center;
+           border-radius: 10px;
+           color: white;
+           position: relative;
+          
+        }
+        .models3{
+            display:flex;
+            flex: 3;
+            width: 800px;
+            height: 500px;
+            margin-left: 50px;
+            /* margin: 0 auto; */
+            margin-bottom: 30px;
+            background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Solar-Panels-Desktop.png);
+            background-size: cover;
+           background-position: center;
+           border-radius: 10px;
+           color: white;
+           position: relative;
+          
+        }
+        .models2{
+            display:flex;
+            /* width: 800px; */
+            flex: 1;
+            height: 500px;
+            /* margin-left: 50px; */
+            /* margin: 0 auto; */
+            margin-bottom: 30px;
+            background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-3-Standard-Desktop.jpg);
+            background-size: cover;
+           background-position: center;
+           border-radius: 10px;
+           color: white;
+           position: relative;
+        }
+        .models4{
+            display:flex;
+            /* width: 800px; */
+            flex: 1;
+            height: 500px;
+            /* margin-left: 50px; */
+            /* margin: 0 auto; */
+            margin-bottom: 30px;
+            background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Powerwall-Desktop.png);
+            background-size: cover;
+           background-position: center;
+           border-radius: 10px;
+           color: white;
+           position: relative;
+        }
+        .contect{
+            position: absolute;
+            bottom: 50px;
+            
+
+        }
+        .modelbox h1{
+            margin-left: 20px;
+            font-size: 70px;
+
+        }
+        .modelbox button{
+            padding: 10px;
+            margin-top: 10px;
+            margin-left: 20px;
+            border: none;
+            border-radius: 5px;
+            background-color: #3e6ae1;
+            color: white;
+            width: 200px;
+            height: 40px;
+            font-weight: bolder;
+
+        }
+        #coloredbtn{
+            color: rgb(0, 0, 0);
+            background-color: white;
+        }
+       .modelbox button:hover{
+            background-color:#242730;
+            color: rgb(255, 255, 255);
+        }
+         #coloredbtn:hover{
+            background-color:#242730;
+            color: rgb(255, 255, 255);
+        }
+        #net:hover{
+          background-color:#cecece;
+            color: rgb(0, 0, 0);
+        }
+        #net{
+          background-color: black; color: white;
+        }
+
+        
+    .footer{
+    display: flex;
+    /* position: fixed; */
+    bottom: 0;
+    left: 0;
+    /* width: 100%; */
+    justify-content: center;
+    padding: 10px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    box-shadow: -5px 0px 20px 1px rgba(0, 0, 0, 0.249);
+    background-color: #3e6ae1;
+    }
+    .footerbtn{
+        padding: 10px;
+        margin: 10px 10px;
+        border: 2px;
+        border-radius: 3px;
+        background-color: rgba(148, 148, 148, 0.788);
+        width: 500px;
+        height: 50px;
+        position: relative;
+        font-size: large;
+        
+    } 
+     .footerbtns{
+        display: inline-block;
+        padding: 10px;
+        margin: 10px 10px;
+        border: 2px;
+        border-radius: 3px;
+        background-color: rgba(148, 148, 148, 0.788);
+        width: 300px;
+        height: 50px;
+        
+    } 
+    .vid{
+      display: flex;
+      width: 100%;
+      z-index: 1;
+      gap: 15px;
+      /* padding: 20px; */
+      margin-bottom: 20px;
+      position: relative;
+    }
+     .vedio{
+      display: flex;
+      flex: 2;
+      z-index: 1;
+             width: 700px;
+             margin-left: 50px;
+            border-radius: 20px;
+            position: relative;
+            
+        }
+         video{
+            width: 100%; 
+            border-radius: 20px;
+            position: relative;
+        }
+        .vidText{
+          position: absolute;
+          z-index: 2;
+          /* margin-top: 300px; */
+          bottom: 0;
+          color: white;
+          padding: 20px;
+        }
+        
+        .vidleft{
+          display: flex;
+          flex: 1;
+          background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Features-Desktop.png);
+          background-position: center;
+          background-size: cover;
+          border-radius: 20px;
+          position: relative;
+          margin-right: 40px;
+        }
+        .vidleftText{
+          position: absolute;
+                    z-index: 2;
+          /* margin-top: 250px; */
+          bottom: 0;
+          color: white;
+          padding: 20px;
+
+        }
+        .chargersearch{
+          display: flex;
+          justify-content: space-around;
+          margin-top: 30px;
+          margin-bottom: 30px;
+          font-weight: bold;
+        }
+        .chargersearch p{
+          font-size: small;
+          font-weight: 100;
+        }
+        .learn{
+          background-color: #f4f4f4;
+        }
+
+
+    </Style>
+</head>
+<body>
+     <header class="fluid-layout">
+      <div class="logo">
+         <svg viewBox="0 0 342 35" xmlns="http://www.w3.org/2000/svg" width="100" height="20">
+        <path fill="currentColor" d="M0 .1a9.7 9.7 0 0 0 7 7h11l.5.1v27.6h6.8V7.3L26 7h11a9.8 9.8 0 0 0 7-7H0zm238.6 0h-6.8v34.8H263a9.7 9.7 0 0 0 6-6.8h-30.3V0zm-52.3 6.8c3.6-1 6.6-3.8 7.4-6.9l-38.1.1v20.6h31.1v7.2h-24.4a13.6 13.6 0 0 0-8.7 7h39.9v-21h-31.2v-7zm116.2 28h6.7v-14h24.6v14h6.7v-21h-38zM85.3 7h26a9.6 9.6 0 0 0 7.1-7H78.3a9.6 9.6 0 0 0 7 7m0 13.8h26a9.6 9.6 0 0 0 7.1-7H78.3a9.6 9.6 0 0 0 7 7m0 14.1h26a9.6 9.6 0 0 0 7.1-7H78.3a9.6 9.6 0 0 0 7 7M308.5 7h26a9.6 9.6 0 0 0 7-7h-40a9.6 9.6 0 0 0 7 7"></path>
+      </svg>
+      </div>
+    <div class="nav">
+        <nav class="nav">
+       <ul>
+          <li><a href="TeslaPage.html">Vehicls</a> 
+            <div class="dropdown">
+              <div class="cars">
+                  <div class="car1">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Vehicles-Model-S-New.png" alt="model S">
+                    <h4>Model S</h4>
+                    <a href="#"><u>Learn More</u></a>
+                    <a href="#"><u>Order</u></a>
+                  </div>
+                    <div class="car1">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Vehicles-Model-3-Performance-LHD.png" alt="model S">
+                    <h4>Model 3</h4>
+                    <a href="#"><u>Learn More</u></a>
+                    <a href="#"><u>Order</u></a>
+                  </div>
+                    <div class="car1">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Vehicles-Model-X-New.png" alt="model S">
+                    <h4>Model Y</h4>
+                    <a href="#"><u>Learn More</u></a>
+                    <a href="#"><u>Order</u></a>
+                  </div>
+                    <div class="car1">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Vehicles-Model-Y-2-v2.png" alt="model S">
+                    <h4>Model X</h4>
+                    <a href="#"><u>Learn More</u></a>
+                    <a href="task7.html"><u>Order</u></a>
+                  </div>
+                    <div class="car1">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Vehicles-Cybertruck-1x.png" alt="model S">
+                    <h4>Cyber Truck</h4>
+                    <a href="#"><u>Learn More</u></a>
+                    <a href="#"><u>Order</u></a>
+                  </div>
+                    <div class="car1">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Vehicles-Inventory.png" alt="model S">
+                    <h4>Inventory</h4>
+                    <a href="#"><u>New</u></a>
+                    <a href="#"><u>Pre-owned</u></a>
+                  </div>
+              </div>
+              <div class="Object">
+                <ul>
+                  <li><a href="#">Current Offers</a></li>
+                  <li><a href="#">Demo Driver</a></li>
+                  <li><a href="#">Trade In</a></li>
+                  <li><a href="#">Pre-Owned</a></li>
+                  <li><a href="#">Features</a></li>
+                  <li><a href="#">Help Me Choose</a></li>
+                  <li><a href="#">Compare</a></li>
+                  <li><a href="#">WorkShops</a></li>
+                  <li><a href="#">Help Me Charge</a></li>
+                  <li><a href="#">Fleet</a></li>
+                  <li><a href="#">Semi</a></li>
+                  <li><a href="#">RoadStar</a></li>
+                </ul>                 
+              </div>
+            </div>
+          </li>   
+           <li> <a href="#">Energy </a>
+            <!-- <div class="dropdown Energy">
+              <div class="cars">
+                  <div class="car1">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Energy-Solar-Panels.png" alt="model S">
+                    <h4>Solar Panels</h4>
+                    <a href="#"><u>Learn More</u></a>
+                    <a href="#"><u>Order</u></a>
+                  </div>
+                    <div class="car1">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Energy-Solar-Roof.png" alt="model S">
+                    <h4>Solar Roof</h4>
+                    <a href="#"><u>Learn More</u></a>
+                    <a href="#"><u>Order</u></a>
+                  </div>
+                    <div class="car1">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Energy-Powerwall-US.png" alt="model S">
+                    <h4>Powerwall</h4>
+                    <a href="#"><u>Learn More</u></a>
+                    <a href="#"><u>Order</u></a>
+                  </div>
+                    <div class="car1">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Energy-Megapack.png" alt="model S">
+                    <h4>Megapack</h4>
+                    <a href="#"><u>Learn More</u></a>
+                  </div>
+              </div>
+              <div class="Object">
+                <ul>
+                  <li><a href="#">Schedual a  Consulution</a></li>
+                  <li><a href="#">Why Solar</a></li>
+                  <li><a href="#">Intensive</a></li>
+                  <li><a href="#">Support</a></li>
+                  <li><a href="#">Partner With Tesla</a></li>
+                  <li><a href="#">Comercial </a></li>
+                  <li><a href="#">Utilities</a></li>
+                </ul>                 
+              </div>
+            </div> -->
+          </li>
+           <li><a href="#">Charging</a>
+            <!-- <div class="dropdown charging">
+              <div class="cars">
+                  <div class="car1">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Charging-Charging.png" alt="model S">
+                    <h4>Charging</h4>
+                    <a href="#"><u>Learn More</u></a>
+                  </div>
+                    <div class="car1">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Charging-Home-Charging.png" alt="model S">
+                    <h4>Home Charging</h4>
+                    <a href="#"><u>Learn More</u></a>
+                    <a href="#"><u>Shop</u></a>
+                  </div>
+                    <div class="car1">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Charging-Supercharging-NA.png" alt="model S">
+                    <h4>SuperCharging</h4>
+                    <a href="#"><u>Learn More</u></a>
+                    <a href="#"><u>Find</u></a>
+                  </div>
+                    <div class="car1">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Charging-Charging-for-Business.png" alt="model S">
+                    <h4>Wall Connectir For Business</h4>
+                    <a href="#"><u>Learn More</u></a>
+                    <a href="task7.html"><u>Order</u></a>
+                  </div>
+                    <div class="car1">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Charging-Supercharger-For-Business.png" alt="model S">
+                    <h4>Supercharger For Business</h4>
+                    <a href="#"><u>Learn More</u></a>
+                    <a href="#"><u>Order</u></a>
+                  </div>
+              </div>
+              <div class="Object">
+                <ul>
+                  <li><a href="#">Help Me Charge</a></li>
+                  <li><a href="#">Charging Culculator</a></li>
+                  <li><a href="#">Charging With NACS</a></li>
+                  <li><a href="#">Supercharger Voting</a></li>
+                  <li><a href="#">Host a Super</a></li>
+                </ul>                 
+              </div>
+            </div> -->
+          </li>
+           <li><a href="#">Descover</a>
+            <!-- <div class="dropdown">
+              <div class="cars" style="text-align: left; justify-content: space-evenly;">
+                  <div class="descover">
+      <h6>Resources
+        <li><a href="#">Demo Drive</a></li>
+        <li><a href="#">Insurance</a></li>
+        <li><a href="#">Current Offers</a></li>
+        <li><a href="#">Learn</a></li>
+        <li><a href="#">vedio Guide</a></li>
+        <li><a href="#">Customer Stories</a></li>
+        <li><a href="#">Events</a></li>
+        <li><a href="#">WorkShops</a></li>
+      </h6>
+      <h6>Location Services 
+        <li><a href="#">Find Us</a></li>
+        <li><a href="#">FInd a Collision center</a></li>
+        <li><a href="#">Find a Certified Installer</a></li>
+      </h6>
+      <h6>Company
+        <li><a href="#">About</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Investor Relations</a></li>
+      </h6>
+
+     </div>
+              </div>
+            </div> -->
+          </li>
+           <li><a href="#">Shop</a>
+            <!-- <div class="dropdown shop">
+              <div class="cars" style="justify-content: center; padding-top: 50px;  ">
+                  <div class="car1" style="width: 200px; margin-right: 50px;">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Shop-Charging.png" alt="model S">
+                    <h4 style="font-size: larger;">Model S</h4>
+                  </div>
+                   <div class="car1" style="width: 200px; margin-right: 50px; ">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Shop-Vehicle-Accessories.png" alt="model S">
+                    <h4 style="font-size: larger;">Model S</h4>
+                  </div>
+                   <div class="car1" style="width: 200px; margin-right: 50px;">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Shop-Apparel.png" alt="model S">
+                    <h4 style="font-size: larger;">Model S</h4>
+                  </div>
+                   <div class="car1" style="width: 200px; margin-right: 50px;">
+                    <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Shop-Lifestyle.png" alt="model S">
+                    <h4 style="font-size: larger;">Model S</h4>
+                  </div>
+                   
+                   
+            </div> -->
+          </li>
+        </ul>
+     </nav>
+    </div>
+   
+         <div  class="icons">
+            <i class="fa-solid fa-question"></i>
+            <i class="fa-solid fa-globe"></i>
+            <i class="fa-regular fa-circle-user"></i>
+         </div>
+    </header>
+    <main>
+        <div class="tesla">
+         <h2>Model 3</h2>
+        <p>2.99% APR Available</p>
+        <a href="task7.html"><button class="btn-color">Order Now</button></a>
+        <button>Learn More</button>  
+       </div>
+    </div>
+    </div>
+   <div class="modelbox fluid-layout">
+     <div class="models">
+        <div class="contect">
+            <h1>Model Y Standard</h1>
+            <button>Order Now</button>
+            <button id="coloredbtn">Learn More</button>  
+            </div>
+    </div>
+     <div class="models2">
+        <div class="contect">
+            <h1>Model Y Standard</h1>
+            <button>Order Now</button>
+            </div>
+    </div>
+   </div>
+    <div class="body">
+        <div class="container1">
+            <div class="currentoffers">
+            <h1>Current Offers</h1>
+            <p>Limited inventory. Take delivery today.</p>
+            <button>Learn more</button>
+            </div>
+            <div class="img1">
+            </div>
+        </div>
+        <div class="container2">
+            <div class="currentoffers">
+            <h1>Anual Shareholder Meeting</h1>
+            <p>The future of Tesla is in your hands. Learn why your vote matters.</p>
+            <button>Learn more</button>
+            </div>
+            <div class="img2">
+            </div>
+        </div>
+    </div>
+     <div class="vid ">
+      <div class="vedio">
+        <video   poster height100= "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Features-Desktop.png "  autoplay   loop>
+        <source src="https://digitalassets.tesla.com/tesla-contents/video/upload/f_auto,q_auto:best/Homepage-FSD-Tablet.mp4" type="video/mp4" type="video/mp4">
+      </video>
+      <div class="vidText">
+        <h2 style="font-size: 40px;">Full-Self Driving (Supervised)</h2>
+        <button class="btn-color">Demo Drive</button>
+        <button>Learn More</button>
+      </div>
+    </div>
+    <div class="vidleft">
+            <div class="vidleftText">
+        <h2 style="font-size: 40px;">Future That Comes Standard</h2>
+        <button class="btn-color">Demo Drive</button>
+      </div>
+    </div>
+     </div>
+     <div class="map">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3235479.853061162!2d-97.37523708571122!3d29.8673285197212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sSuperchargers!5e0!3m2!1sen!2sso!4v1759952946586!5m2!1sen!2sso" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+     </div>
+     <div class="chargersearch">
+      <h2>Find Your Charge
+        <p>View the network of Tesla Superchargers and Destination Chargers available near you.</p>
+        <button id="net">Network View  </button>
+        <button>Learn More</button>
+      </h2>
+      <h2>33,395 <i class="fa-solid fa-bolt" style="color: rgba(255, 0, 0, 0.801);"></i>
+      <p>Superchargers</p></h2>
+      <h2>10,317 <i class="fa-solid fa-charging-station" style="color: #242730;"></i>
+      <p>Destination Chargers</p></h2>
+
+     </div>
+     <div class="modelbox">
+     <div class="models3">
+        <div class="contect">
+            <h1>Solar Panels
+              <p style="font-size: large; ">Use Solar Energy to Power Your Home and Charge Your Tesla</p>
+            </h1>
+            <button>Order Now</button>
+            <button id="coloredbtn">Learn more</button>
+            </div>
+    </div>
+     <div class="models4">
+        <div class="contect">
+            <h1>Model Y Standard</h1>
+            <button>Order Now</button>
+            <!-- <button id="coloredbtn">Learn more</button> -->
+            </div>
+    </div>
+    
+    </main>
+     <footer>
+  <div class="footer">
+    <button class="footerbtn"><i class="fa-solid fa-comment" style="color:rgb(255, 255, 255);"></i>Ask any question</button>
+    <button class="footerbtns"><i class="fa-solid fa-dharmachakra" style="color: rgb(26, 116, 206);"></i>Schedual drive today</button>
+  </div> 
+    </footer>
+   
+</body>
+
+</html>
